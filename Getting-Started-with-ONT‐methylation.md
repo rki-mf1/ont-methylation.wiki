@@ -1,5 +1,3 @@
-# Getting Started with ONT‐methylation
-
 This small test dataset helps you understand how to run the pipeline and interpret the outputs.
 
 ## Quick start — single sample
