@@ -1,3 +1,5 @@
+#Getting Started with ONT‐methylation
+
 This small test dataset helps you understand how to run the pipeline and interpret the outputs.
 
 ## Quick start — single sample
@@ -5,7 +7,7 @@ This small test dataset helps you understand how to run the pipeline and interpr
 The easiest way to run the pipeline for one sample:
 
 ```bash
-nextflow run rki-mf1/ont-methylation -r 0.0.1 --fasta sample_test.fasta --bam sample_test.bam`
+nextflow run rki-mf1/ont-methylation -r 0.0.1 --fasta sample_test.fasta --bam sample_test.bam
 ```
 
 **Important:** the `--fasta` and `--bam` files must share the same **basename**.  
