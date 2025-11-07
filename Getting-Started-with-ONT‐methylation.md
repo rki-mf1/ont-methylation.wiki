@@ -46,7 +46,7 @@ Download the references CSV:
 Download the mappings CSV:  
 `wget --no-check-certificate https://osf.io/aek69/download -O mappings.csv`
 
-The CSVs should follow the format expected by the pipeline (one row per sample, with columns matching the `--fasta` and `--bam` fields).
+These two CSV files provide the paths to the reference FASTA files and their corresponding BAM files. Each file should follow the format expected by the pipeline, with one row per sample and matching sample IDs.
 
 ### Step 3 — run the pipeline with `--list`
 
