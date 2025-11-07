@@ -58,3 +58,5 @@ These two CSV files provide the paths to the reference FASTA files and their cor
 ```bash
 nextflow run rki-mf1/ont-methylation -r 0.0.1 --list --fasta references.csv --bam mappings.csv -profile local,docker
 ```
+
+WIP describe the output
