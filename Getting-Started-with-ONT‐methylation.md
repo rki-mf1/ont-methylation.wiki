@@ -29,6 +29,7 @@ To run the pipeline on multiple samples at once, use the `--list` option. The pr
 ```bash
 wget --no-check-certificate "https://files.de-1.osf.io/v1/resources/bx6dk/providers/osfstorage/?zip=" -O data.zip
 unzip data.zip
+rm data.zip
 ``` 
 
 After unzipping, the folder structure will look like this:
