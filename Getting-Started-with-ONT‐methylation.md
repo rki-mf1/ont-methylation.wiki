@@ -21,7 +21,7 @@ If your FASTA and BAM filenames do not share the same basename, use the `--list`
 
 ## Using the `--list` option
 
-To run the pipeline on multiple samples at once, use the `--list` option. The provided test dataset contains three *Klebsiella pneumoniae* references and the corresponding BAM files. The BAMs were produced by basecalling with **Dorado**, including modified-base information (see the “Preparing input: Basecalling with Dorado” section in the docs).
+To run the pipeline on multiple samples at once, use the `--list` option. The provided test dataset contains three *Klebsiella pneumoniae* references and the corresponding BAM files. The BAMs were produced by basecalling with **Dorado**, including modified-base information (see the “Preparing input: Basecalling with Dorado” section in the docs). For this quick tutorial, the files have been subsampled.
 
 ### Step 1 — download the test data
 
