@@ -40,6 +40,8 @@ rm data.zip
 
 After unzipping, the folder structure will look like this:
 
+`mappings.csv`
+`references.csv`  
 `simple_test/`  
 `├── barcode01.bam`  
 `├── barcode01_reference.fasta`  
@@ -48,18 +50,9 @@ After unzipping, the folder structure will look like this:
 `├── barcode03.bam`  
 `└── barcode03_reference.fasta`
 
-### Step 2 — download reference and mapping CSVs
+The references.csv and mapping.csv files provide the paths to the reference FASTA files and their corresponding BAM files. Each file should follow the format expected by the pipeline, with one row per sample and matching sample IDs.
 
-Download the CSVs holding the information about reference genomes and the mapping files (for the `--list` input):  
-
-```bash
-wget --no-check-certificate https://osf.io/8c7me/download -O references.csv
-wget --no-check-certificate https://osf.io/aek69/download -O mappings.csv
-```
-
-These two CSV files provide the paths to the reference FASTA files and their corresponding BAM files. Each file should follow the format expected by the pipeline, with one row per sample and matching sample IDs.
-
-### Step 3 — run the pipeline with `--list`
+### Step 2 — run the pipeline with `--list`
 
 ```bash
 nextflow run rki-mf1/ont-methylation -r 0.0.3 --list --fasta references.csv --bam mappings.csv -profile local,docker
