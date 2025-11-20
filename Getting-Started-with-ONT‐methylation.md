@@ -41,7 +41,9 @@ rm data.zip
 After unzipping, the folder structure will look like this:
 
 `mappings.csv`
+
 `references.csv`  
+
 `simple_test/`  
 `├── barcode01.bam`  
 `├── barcode01_reference.fasta`  
