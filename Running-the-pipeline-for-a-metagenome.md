@@ -22,14 +22,14 @@ rm meta_data.zip
 
 After unzipping, the folder structure will look like this:
 
-metagenome.fasta
+`metagenome.fasta`
 
-metagenome.bam
+`metagenome.bam`
 
-bins_folder/  
-├── bin1.fasta 
-├── bin2.fasta 
-└── bin3.fasta
+`bins_folder/  `
+`├── bin1.fasta `
+`├── bin2.fasta `
+`└── bin3.fasta`
 
 
 ### Step 2 — run the pipeline with --list (-meta)
