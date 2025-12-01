@@ -29,9 +29,9 @@ After unzipping, the folder structure will look like this:
 
 The total size of this folder is 1.4 GB (slightly large for a toy dataset, sorry!). For this example, the data was subsampled and only three bins were selected to keep it manageable.
 
-The pipeline can be run using the `-meta` option along with the `--bin_folder` parameter to specify the folder containing the binned assemblies:
+The pipeline can be run using the `--meta` option along with the `--bin_folder` parameter to specify the folder containing the binned assemblies:
 
 ```bash
-nextflow run rki-mf1/ont-methylation -r 0.0.3 --list --fasta metagenome.fasta --bam metagenome.bam --meta --bin_folder bins_folder
+nextflow run rki-mf1/ont-methylation -r 0.0.3 --fasta metagenome.fasta --bam metagenome.bam --meta --bin_folder bins_folder
 -profile local,docker
 ```
