@@ -5,7 +5,7 @@ The -meta option is designed for **finding DNA modification motifs in metagenome
 As input for the pipeline, you will need:
 
 1. A **BAM file** produced by **Dorado** that contains the basecalled reads with modified-base information.  
-2. A **FASTA file** obtained from your metagenomic assembly (we recommend using **Flye with -meta** for this step).  
+2. A **FASTA file** obtained from your metagenomic assembly (we recommend using **Flye with --meta** for this step).  
 3. A **bin folder**, where each bin is already separated into different FASTA files representing individual genomes.  
 
 This example dataset demonstrates how to perform this analysis using pre-assembled and binned data. The pipeline will process the BAM and FASTA files, linking them with the corresponding bins to detect motifs in each metagenomic bin.
